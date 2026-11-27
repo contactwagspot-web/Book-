@@ -1,0 +1,328 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — BookWave Store</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b10d5f6a21ef6835===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#C59B43',
+        'success': '#1E6B43',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F4E0',
+        'on-success-container': '#0B3B21',
+        'warning': '#8C5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C2',
+        'on-warning-container': '#3E2600',
+        'light-primary': '#230F03',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#3B2314',
+        'light-on-primary-container': '#AC8874',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDCE70',
+        'light-on-secondary-container': '#775600',
+        'light-tertiary': '#00181A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#112D30',
+        'light-on-tertiary-container': '#799598',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#1E1B19',
+        'light-surface': '#FFF8F5',
+        'light-surface-dim': '#E0D8D5',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF2EF',
+        'light-surface-container': '#F4ECE9',
+        'light-surface-container-high': '#EFE6E3',
+        'light-surface-container-highest': '#E9E1DE',
+        'light-on-surface': '#1E1B19',
+        'light-surface-variant': '#F0DFD7',
+        'light-on-surface-variant': '#50443F',
+        'light-outline': '#82746E',
+        'light-outline-variant': '#D4C3BB',
+        'light-inverse-surface': '#33302E',
+        'light-inverse-on-surface': '#F7EFEC',
+        'light-inverse-primary': '#E7BEA8',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#E7BEA8',
+        'dark-on-primary': '#442A1B',
+        'dark-primary-container': '#3B2314',
+        'dark-on-primary-container': '#AC8874',
+        'dark-secondary': '#EEC064',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#7D5B00',
+        'dark-on-secondary-container': '#FFD78B',
+        'dark-tertiary': '#AFCCCF',
+        'dark-on-tertiary': '#193438',
+        'dark-tertiary-container': '#112D30',
+        'dark-on-tertiary-container': '#799598',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#161311',
+        'dark-on-background': '#E9E1DE',
+        'dark-surface': '#161311',
+        'dark-surface-dim': '#161311',
+        'dark-surface-bright': '#3C3836',
+        'dark-surface-container-lowest': '#100E0C',
+        'dark-surface-container-low': '#1E1B19',
+        'dark-surface-container': '#221F1D',
+        'dark-surface-container-high': '#2D2927',
+        'dark-surface-container-highest': '#383432',
+        'dark-on-surface': '#E9E1DE',
+        'dark-surface-variant': '#50443F',
+        'dark-on-surface-variant': '#D4C3BB',
+        'dark-outline': '#9C8E87',
+        'dark-outline-variant': '#50443F',
+        'dark-inverse-surface': '#E9E1DE',
+        'dark-inverse-on-surface': '#33302E',
+        'dark-inverse-primary': '#775845',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'book-hover': '280ms',
+        'surface-enter': '260ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'book-hover': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'book-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Task Flow Header -->
+  <header class="bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-5xl mx-auto px-4 lg:px-6 py-4 flex items-center justify-between">
+      <a href="../all-books/AllBooks.html" class="inline-flex items-center gap-2 text-light-primary hover:text-light-secondary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        <span class="text-label-lg">Continue Shopping</span>
+      </a>
+      <span class="font-headline text-headline-sm text-light-primary">BookWave Checkout</span>
+      <span class="inline-flex items-center gap-1 text-label-md text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-body-md text-success" aria-hidden="true">lock</span>
+        Secure Order
+      </span>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 lg:px-6 py-10">
+    <!-- State Switcher for Previewing Payment Status Screens -->
+    <div class="mb-8 flex flex-wrap items-center justify-between gap-3 bg-light-surface-container-low border border-light-outline-variant rounded-md p-3">
+      <span class="text-label-md text-light-on-surface-variant">Preview Flow State (Gateway Integration Ready):</span>
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="setFlowState(&#39;checkout&#39;)" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary text-label-md">Checkout Form</button>
+        <button type="button" onclick="setFlowState(&#39;success&#39;)" class="px-3 py-1.5 rounded bg-success-container text-on-success-container text-label-md">Payment Verified</button>
+        <button type="button" onclick="setFlowState(&#39;failed&#39;)" class="px-3 py-1.5 rounded bg-light-error-container text-light-on-error-container text-label-md">Payment Failed</button>
+      </div>
+    </div>
+
+    <!-- Checkout Form View -->
+    <section id="view-checkout" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <form id="checkout-form" class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 lg:p-8 flex flex-col gap-6">
+        <div>
+          <h1 class="font-headline text-headline-md text-light-primary">Customer &amp; Delivery Details</h1>
+          <p class="text-body-sm text-light-on-surface-variant mt-1">
+            Ebook download links are unlocked only after payment verification—never exposed beforehand.
+          </p>
+        </div>
+
+        <label class="flex flex-col gap-1.5">
+          <span class="text-label-md text-light-on-surface">Customer Name</span>
+          <input id="cust-name" type="text" required placeholder="Clara Vance" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md">
+        </label>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span class="text-label-md text-light-on-surface">Email Address</span>
+            <input id="cust-email" type="email" required placeholder="clara@example.com" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="text-label-md text-light-on-surface">WhatsApp / Mobile Number</span>
+            <input id="cust-whatsapp" type="tel" required placeholder="+1 555 019 2834" class="w-full px-3.5 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md">
+          </label>
+        </div>
+
+        <div class="flex flex-col gap-3 pt-2">
+          <span class="text-label-md text-light-on-surface">Payment Method</span>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-primary bg-light-surface-container-low cursor-pointer">
+              <input type="radio" name="paymethod" value="card" checked class="text-light-primary">
+              <span class="text-label-md text-light-primary">Credit / Debit Card</span>
+            </label>
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer">
+              <input type="radio" name="paymethod" value="mobile" class="text-light-primary">
+              <span class="text-label-md text-light-on-surface">Mobile Money</span>
+            </label>
+            <label class="flex items-center gap-2.5 p-3 rounded border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer">
+              <input type="radio" name="paymethod" value="paypal" class="text-light-primary">
+              <span class="text-label-md text-light-on-surface">PayPal</span>
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container text-label-lg transition-colors duration-state-change">
+          Place Order · $31.49
+        </button>
+      </form>
+
+      <!-- Order Summary -->
+      <aside class="lg:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-md p-6 flex flex-col gap-5">
+        <h2 class="font-headline text-headline-sm text-light-primary">Order Summary</h2>
+        <div class="flex flex-col gap-3 divide-y divide-light-outline-variant">
+          <div class="flex items-center justify-between pt-2">
+            <div>
+              <p class="text-title-sm text-light-primary">The Psychology of Money</p>
+              <p class="text-body-sm text-light-on-surface-variant">Morgan Housel · EPUB &amp; PDF</p>
+            </div>
+            <span class="text-title-sm text-light-primary tabular-nums">$14.99</span>
+          </div>
+          <div class="flex items-center justify-between pt-3">
+            <div>
+              <p class="text-title-sm text-light-primary">The 5 Levels of Leadership</p>
+              <p class="text-body-sm text-light-on-surface-variant">John C. Maxwell · EPUB &amp; PDF</p>
+            </div>
+            <span class="text-title-sm text-light-primary tabular-nums">$16.50</span>
+          </div>
+        </div>
+
+        <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-2">
+          <div class="flex justify-between text-body-md text-light-on-surface-variant">
+            <span>Digital Delivery</span>
+            <span>Free</span>
+          </div>
+          <div class="flex justify-between items-baseline pt-2">
+            <span class="text-title-md text-light-primary">Total</span>
+            <span class="font-headline text-headline-md text-light-primary tabular-nums">$31.49</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Payment Verified Success Screen -->
+    <section id="view-success" class="hidden max-w-2xl mx-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-8 text-center flex flex-col items-center gap-5">
+      <span class="w-14 h-14 rounded-full bg-success-container text-on-success-container flex items-center justify-center">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check_circle</span>
+      </span>
+      <h2 class="font-headline text-headline-lg text-light-primary">Payment Verified — Ready to Read</h2>
+      <p class="text-body-md text-light-on-surface-variant max-w-prose">
+        Order <span class="font-mono text-mono-sm text-light-primary">#BW-4098</span> has been verified. Your secure, signed digital download links are unlocked below and sent to your email and WhatsApp.
+      </p>
+      <div class="w-full bg-light-surface-container-low border border-light-outline-variant rounded-md p-4 flex flex-col gap-3 text-left">
+        <div class="flex items-center justify-between">
+          <span class="text-title-sm text-light-primary">The Psychology of Money (EPUB + PDF)</span>
+          <span class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary text-label-md">Download Ready</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="text-title-sm text-light-primary">The 5 Levels of Leadership (EPUB + PDF)</span>
+          <span class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary text-label-md">Download Ready</span>
+        </div>
+      </div>
+      <a href="../all-books/AllBooks.html" class="text-label-lg text-light-secondary hover:text-light-primary">Return to Storefront</a>
+    </section>
+
+    <!-- Payment Failed Screen -->
+    <section id="view-failed" class="hidden max-w-2xl mx-auto bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-8 text-center flex flex-col items-center gap-5">
+      <span class="w-14 h-14 rounded-full bg-light-error-container text-light-on-error-container flex items-center justify-center">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">error</span>
+      </span>
+      <h2 class="font-headline text-headline-lg text-light-primary">Payment Could Not Be Verified</h2>
+      <p class="text-body-md text-light-on-surface-variant max-w-prose">
+        Your card or payment provider declined the transaction. No funds were captured and digital downloads remain locked.
+      </p>
+      <button type="button" onclick="setFlowState(&#39;checkout&#39;)" class="px-6 py-3 rounded bg-light-primary text-light-on-primary text-label-lg">
+        Try Another Payment Method
+      </button>
+    </section>
+  </main>
+
+  <script>
+    window.setFlowState = function(state) {
+      document.getElementById('view-checkout').classList.toggle('hidden', state !== 'checkout');
+      document.getElementById('view-success').classList.toggle('hidden', state !== 'success');
+      document.getElementById('view-failed').classList.toggle('hidden', state !== 'failed');
+    };
+
+    document.getElementById('checkout-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      setFlowState('success');
+    });
+  </script>
+
+
+</body></html>
