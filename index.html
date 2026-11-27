@@ -1,0 +1,819 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookWave Store — Discover Books. Transform Your Thinking.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b10d5f6a21ef6835===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#C59B43',
+        'success': '#1E6B43',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F4E0',
+        'on-success-container': '#0B3B21',
+        'warning': '#8C5A00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C2',
+        'on-warning-container': '#3E2600',
+        'light-primary': '#230F03',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#3B2314',
+        'light-on-primary-container': '#AC8874',
+        'light-secondary': '#7A5900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDCE70',
+        'light-on-secondary-container': '#775600',
+        'light-tertiary': '#00181A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#112D30',
+        'light-on-tertiary-container': '#799598',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F5',
+        'light-on-background': '#1E1B19',
+        'light-surface': '#FFF8F5',
+        'light-surface-dim': '#E0D8D5',
+        'light-surface-bright': '#FFF8F5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FAF2EF',
+        'light-surface-container': '#F4ECE9',
+        'light-surface-container-high': '#EFE6E3',
+        'light-surface-container-highest': '#E9E1DE',
+        'light-on-surface': '#1E1B19',
+        'light-surface-variant': '#F0DFD7',
+        'light-on-surface-variant': '#50443F',
+        'light-outline': '#82746E',
+        'light-outline-variant': '#D4C3BB',
+        'light-inverse-surface': '#33302E',
+        'light-inverse-on-surface': '#F7EFEC',
+        'light-inverse-primary': '#E7BEA8',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#E7BEA8',
+        'dark-on-primary': '#442A1B',
+        'dark-primary-container': '#3B2314',
+        'dark-on-primary-container': '#AC8874',
+        'dark-secondary': '#EEC064',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#7D5B00',
+        'dark-on-secondary-container': '#FFD78B',
+        'dark-tertiary': '#AFCCCF',
+        'dark-on-tertiary': '#193438',
+        'dark-tertiary-container': '#112D30',
+        'dark-on-tertiary-container': '#799598',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#161311',
+        'dark-on-background': '#E9E1DE',
+        'dark-surface': '#161311',
+        'dark-surface-dim': '#161311',
+        'dark-surface-bright': '#3C3836',
+        'dark-surface-container-lowest': '#100E0C',
+        'dark-surface-container-low': '#1E1B19',
+        'dark-surface-container': '#221F1D',
+        'dark-surface-container-high': '#2D2927',
+        'dark-surface-container-highest': '#383432',
+        'dark-on-surface': '#E9E1DE',
+        'dark-surface-variant': '#50443F',
+        'dark-on-surface-variant': '#D4C3BB',
+        'dark-outline': '#9C8E87',
+        'dark-outline-variant': '#50443F',
+        'dark-inverse-surface': '#E9E1DE',
+        'dark-inverse-on-surface': '#33302E',
+        'dark-inverse-primary': '#775845',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'book-hover': '280ms',
+        'surface-enter': '260ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'book-hover': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'book-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    @keyframes floatBook {
+      0%, 100% { transform: perspective(1000px) rotateY(-12deg) rotateX(4deg) translateY(0px); }
+      50% { transform: perspective(1000px) rotateY(-8deg) rotateX(6deg) translateY(-10px); }
+    }
+    .hero-book-3d {
+      animation: floatBook 6s ease-in-out infinite;
+      transform-style: preserve-3d;
+    }
+    .hero-book-3d:hover {
+      animation-play-state: paused;
+      transform: perspective(1000px) rotateY(-2deg) rotateX(2deg) translateY(-6px);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .hero-book-3d { animation: none; transform: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Announcement Bar -->
+  <div class="bg-light-primary text-light-on-primary py-2 px-4 text-center">
+    <p data-design-text-token="label-md" class="font-body text-label-md">
+      Instant digital delivery in EPUB &amp; PDF after verified payment · International Curated Editions
+    </p>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-4 lg:px-6 h-18 py-3.5 flex items-center justify-between gap-4">
+      <!-- Brand Logo (Open-Book Concept) -->
+      <a href="../homepage/BookWaveHomepage.html" class="flex items-center gap-2.5 focus-visible:outline-2 focus-visible:outline-gold-accent rounded">
+        <svg class="w-9 h-9 text-light-primary shrink-0" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M20 11C15.5 8 9.5 7.5 5 9V30C9.5 28.5 15.5 29 20 32C24.5 29 30.5 28.5 35 30V9C30.5 7.5 24.5 8 20 11Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+          <path d="M20 11V32" stroke="currentColor" stroke-width="2"></path>
+          <path d="M8.5 14C11.5 13 14.5 13.5 17 15" stroke="#C59B43" stroke-width="1.75" stroke-linecap="round"></path>
+          <path d="M8.5 19C11.5 18 14.5 18.5 17 20" stroke="#C59B43" stroke-width="1.75" stroke-linecap="round"></path>
+          <path d="M23 15C25.5 13.5 28.5 13 31.5 14" stroke="#C59B43" stroke-width="1.75" stroke-linecap="round"></path>
+          <path d="M23 20C25.5 18.5 28.5 18 31.5 19" stroke="#C59B43" stroke-width="1.75" stroke-linecap="round"></path>
+        </svg>
+        <div class="flex flex-col">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary leading-none">BookWave</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-secondary uppercase tracking-widest">Store</span>
+        </div>
+      </a>
+
+      <!-- Desktop Primary Nav -->
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-7">
+        <a href="../homepage/BookWaveHomepage.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-primary border-b-2 border-gold-accent pb-0.5">Home</a>
+        <a href="../all-books/AllBooks.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Books</a>
+        <a href="#categories" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Categories</a>
+        <a href="#about" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">About</a>
+        <a href="#footer" data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-2">
+        <button id="open-search-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search books" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+        </button>
+
+        <a href="../admin-dashboard/AdminDashboard.html" aria-label="Account and Admin" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md">Account</span>
+        </a>
+
+        <button id="open-cart-btn" type="button" aria-label="Open shopping cart" class="relative inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-light-surface-container-low border border-light-outline-variant hover:border-gold-accent text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span data-design-text-token="label-md" class="font-body text-label-md hidden sm:inline">Cart</span>
+          <span id="cart-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-secondary text-light-on-secondary tabular-nums">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm">2</span>
+          </span>
+        </button>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Collapsible Search Bar -->
+    <div id="search-drawer" class="hidden border-t border-light-outline-variant bg-light-surface-container-low py-3 px-4">
+      <div class="max-w-3xl mx-auto flex items-center gap-3">
+        <div class="relative flex-1 flex items-center">
+          <span class="material-symbols-outlined text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+          <input id="hero-search-input" type="search" placeholder="Search by book title, author, or topic..." class="w-full pl-10 pr-4 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <a href="../all-books/AllBooks.html" class="px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Search</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-drawer" class="hidden fixed inset-0 z-40 bg-light-scrim/40 lg:hidden">
+    <div class="w-72 max-w-full bg-light-surface min-h-[1024px] p-6 flex flex-col gap-6 border-r border-light-outline-variant" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex items-center justify-between">
+        <span class="font-headline text-headline-sm text-light-primary">BookWave Store</span>
+        <button id="close-mobile-menu" type="button" aria-label="Close menu" class="w-9 h-9 rounded-full flex items-center justify-center hover:bg-light-surface-container">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-4">
+        <a href="../homepage/BookWaveHomepage.html" class="text-title-md text-light-primary">Home</a>
+        <a href="../all-books/AllBooks.html" class="text-title-md text-light-on-surface-variant">All Books</a>
+        <a href="#categories" class="text-title-md text-light-on-surface-variant">Categories</a>
+        <a href="#about" class="text-title-md text-light-on-surface-variant">About BookWave</a>
+        <a href="../checkout/Checkout.html" class="text-title-md text-light-on-surface-variant">Checkout</a>
+        <a href="../admin-dashboard/AdminDashboard.html" class="text-title-md text-light-secondary">Admin Portal</a>
+      </nav>
+    </div>
+  </div>
+
+  <main class="flex-1">
+    <!-- Cinematic Hero Section with 3D Floating Book -->
+    <section class="bg-light-surface-container-low border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 lg:px-6 py-12 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 flex flex-col items-start gap-6">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-secondary">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">auto_stories</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md">International Digital Bookstore</span>
+          </span>
+
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-primary text-balance">
+            Discover Books. Transform Your Thinking.
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+            Explore powerful ideas, timeless knowledge and books that change perspectives. Curated digital editions ready for instant reading on any device.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <!-- COMPONENT: button-primary -->
+            <a href="../all-books/AllBooks.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Explore Books</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#bestsellers" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:border-gold-accent transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Best Sellers</span>
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-8 pt-4 border-t border-light-outline-variant w-full">
+            <div>
+              <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary tabular-nums">12,400+</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Global Readers</p>
+            </div>
+            <div>
+              <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary tabular-nums">EPUB &amp; PDF</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">DRM-Clean Formats</p>
+            </div>
+            <div>
+              <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary tabular-nums">4.9 / 5.0</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Verified Reviews</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Floating Book Showcase -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-full max-w-md">
+            <div class="hero-book-3d bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-4 shadow-xl transition-transform duration-book-hover ease-book-hover">
+              <div class="relative rounded-md overflow-hidden aspect-[4/3] bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAMtdPoTBpwggOXXtWnQzrJvcAGvLGKz1426t19FemAA_NfCnEFrs_lHZkZC7NyZ6u4zORB3yAv07OeiWMxgzNEyyHTgkr6d7y7IXMKrowxL5Br3DJ2WWEpZEbP3HmOKZJIZODxI56X0eWQtGTJkUr7Zn4N90HXYKbjCag7TJaRiLp9EPaoKedf5g-xdQ0WPZ2ml2WMiLYgp3zHT2Ilfedwo9UafSkmZtNpeBj0j8qxMwAD5JI4DV7krAb0DwLk" alt="Curated hardcover edition resting on warm cream stone with soft morning light" class="w-full h-full object-cover" data-stitch-original-src="4e2ba7d952212c48===../../images/hero_editorial_book.jpg">
+              </div>
+              <div class="pt-4 flex items-center justify-between gap-4">
+                <div>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-secondary uppercase">Editor&#39;s Spotlight</span>
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary">The Psychology of Money</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Morgan Housel · Digital Edition</p>
+                </div>
+                <a href="../book-details/BookDetails.html" class="px-4 py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container shrink-0 transition-colors duration-state-change">
+                  <span data-design-text-token="label-md" class="font-body text-label-md tabular-nums">$14.99</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured & Bestselling Books Catalogue -->
+    <section id="bestsellers" class="max-w-7xl mx-auto px-4 lg:px-6 py-16 flex flex-col gap-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-secondary uppercase">Curated Collection</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary mt-1">
+            Featured &amp; Bestselling Books
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">
+            Authentic licensed cover artwork is uploaded by the store administrator; titles below display marked placeholders until uploaded.
+          </p>
+        </div>
+        <a href="../all-books/AllBooks.html" class="inline-flex items-center gap-1.5 text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">View All Books</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <!-- Dynamic Book Grid (Populated via JS array prepared for Supabase) -->
+      <div id="featured-books-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+        <!-- Cards rendered by JS -->
+      </div>
+    </section>
+
+    <!-- Recently Added Books Banner Strip -->
+    <section class="bg-light-surface-container-low border-y border-light-outline-variant py-14">
+      <div class="max-w-7xl mx-auto px-4 lg:px-6 flex flex-col gap-8">
+        <div class="flex items-center justify-between gap-4">
+          <div>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-secondary uppercase">Fresh Arrivals</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary mt-1">Recently Added Editions</h2>
+          </div>
+          <a href="../all-books/AllBooks.html" class="text-label-lg text-light-primary hover:text-light-secondary">Browse Newest</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col sm:flex-row gap-5 items-start">
+            <div class="w-28 shrink-0 aspect-[2/3] rounded border border-dashed border-light-outline bg-light-surface-container flex flex-col items-center justify-center p-2 text-center">
+              <span class="material-symbols-outlined text-light-on-surface-variant mb-1" aria-hidden="true">menu_book</span>
+              <span class="text-label-sm text-light-on-surface-variant">Cover Pending Upload</span>
+            </div>
+            <div class="flex flex-col gap-2 flex-1">
+              <span class="text-label-sm text-light-secondary uppercase">Scientific Management</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">Shop Management</h3>
+              <p class="text-body-sm text-light-on-surface-variant">Frederick Winslow Taylor</p>
+              <p class="text-body-md text-light-on-surface-variant">The foundational treatise on workflow clarity, time study, and industrial efficiency.</p>
+              <div class="pt-2 flex items-center justify-between gap-3">
+                <span class="text-title-md text-light-primary tabular-nums">$9.99</span>
+                <a href="../book-details/BookDetails.html" class="px-4 py-2 rounded border border-light-outline-variant hover:border-gold-accent text-label-md text-light-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col sm:flex-row gap-5 items-start">
+            <div class="w-28 shrink-0 aspect-[2/3] rounded border border-dashed border-light-outline bg-light-surface-container flex flex-col items-center justify-center p-2 text-center">
+              <span class="material-symbols-outlined text-light-on-surface-variant mb-1" aria-hidden="true">menu_book</span>
+              <span class="text-label-sm text-light-on-surface-variant">Cover Pending Upload</span>
+            </div>
+            <div class="flex flex-col gap-2 flex-1">
+              <span class="text-label-sm text-light-secondary uppercase">Leadership</span>
+              <h3 class="font-headline text-headline-sm text-light-primary">The 5 Levels of Leadership</h3>
+              <p class="text-body-sm text-light-on-surface-variant">John C. Maxwell</p>
+              <p class="text-body-md text-light-on-surface-variant">Proven steps to maximize your potential from positional authority to lasting influence.</p>
+              <div class="pt-2 flex items-center justify-between gap-3">
+                <span class="text-title-md text-light-primary tabular-nums">$16.50</span>
+                <a href="../book-details/BookDetails.html" class="px-4 py-2 rounded border border-light-outline-variant hover:border-gold-accent text-label-md text-light-primary">View Details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse by Category -->
+    <section id="categories" class="max-w-7xl mx-auto px-4 lg:px-6 py-16 flex flex-col gap-8">
+      <div>
+        <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-secondary uppercase">Curated Shelves</span>
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary mt-1">Browse by Category</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <a href="../all-books/AllBooks.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3 hover:border-gold-accent transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-light-secondary text-headline-md" aria-hidden="true">account_balance</span>
+          <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-primary">Personal Finance</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Wealth psychology, investing &amp; financial independence.</p>
+        </a>
+
+        <a href="../all-books/AllBooks.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3 hover:border-gold-accent transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-light-secondary text-headline-md" aria-hidden="true">workspace_premium</span>
+          <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-primary">Leadership</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Team stewardship, influence &amp; executive clarity.</p>
+        </a>
+
+        <a href="../all-books/AllBooks.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3 hover:border-gold-accent transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-light-secondary text-headline-md" aria-hidden="true">precision_manufacturing</span>
+          <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-primary">Management &amp; Ops</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Systems thinking, productivity &amp; classic operations.</p>
+        </a>
+
+        <a href="../all-books/AllBooks.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3 hover:border-gold-accent transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-light-secondary text-headline-md" aria-hidden="true">psychology</span>
+          <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-primary">Mindset &amp; Growth</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Decision-making, habits &amp; timeless philosophy.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Why Choose BookWave -->
+    <section id="about" class="bg-light-surface-container-low border-y border-light-outline-variant py-16">
+      <div class="max-w-7xl mx-auto px-4 lg:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8WqMlelDY0dh6W1sfjzKK4ffUveT3PiWHa6xvA4ksZMvuM5PYraEhPPEnRPr-RZf8gcm2UVXeYiq39m6yLh-d-YuwYSuIj5Hv5cBBsa057SBicMimCd0XjiNKj-q9GxyXKpC0JwtGTuK129lc0Y3Y5iW5t2wGAhYMvFX_OyJO6ginKK__Zf3jhY7HWa2tnuSOiMllUICxxUE6ax3D4WebnUgr3_NcV25SGNtkb7QgnaywLMwC_1N_4BMu1nung7IBI7Y" alt="Minimalist international bookstore reading lounge with oak shelving and warm daylight" class="w-full rounded-lg border border-light-outline-variant object-cover aspect-[16/10]" data-stitch-original-src="8924aa6465441c82===../../images/about_bookstore_interior.jpg">
+        </div>
+        <div class="lg:col-span-7 flex flex-col gap-6">
+          <div>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-secondary uppercase">Why Choose BookWave</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary mt-1">
+              Crafted for Serious Readers Worldwide
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-2 text-light-primary">
+                <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">verified_user</span>
+                <h3 class="font-body text-title-md">Verified Digital Delivery</h3>
+              </div>
+              <p class="text-body-md text-light-on-surface-variant">Download links unlock securely only after payment verification—protecting authors and readers.</p>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-2 text-light-primary">
+                <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">devices</span>
+                <h3 class="font-body text-title-md">Universal EPUB &amp; PDF</h3>
+              </div>
+              <p class="text-body-md text-light-on-surface-variant">Read effortlessly on Kindle, Apple Books, Kobo, tablet, or desktop.</p>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-2 text-light-primary">
+                <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">chat</span>
+                <h3 class="font-body text-title-md">WhatsApp &amp; Email Support</h3>
+              </div>
+              <p class="text-body-md text-light-on-surface-variant">Instant order receipts and human assistance whenever you need help.</p>
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center gap-2 text-light-primary">
+                <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">library_books</span>
+                <h3 class="font-body text-title-md">Curated Catalog</h3>
+              </div>
+              <p class="text-body-md text-light-on-surface-variant">Every title is hand-picked for enduring ideas rather than algorithmic clutter.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="max-w-7xl mx-auto px-4 lg:px-6 py-16 flex flex-col gap-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-secondary uppercase">Reader Voices</span>
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary mt-1">
+          Trusted by Readers in 40+ Countries
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-5">
+          <p class="text-body-md text-light-on-surface-variant text-pretty">
+            “BookWave feels like walking into an independent bookshop. Checkout took thirty seconds and my EPUB arrived the moment payment cleared.”
+          </p>
+          <div class="flex items-center gap-3 pt-3 border-t border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBoXA41AeLGbVb4DLr4b3r7WXQhVeYKhn6MgF_-tBKoMnUaeeo00G_ao3-IJf82Suew3XeA9SsdPMC936nmlC3MLta3qt0gQ1XJfDnXIXuVu7PgMQEZfLJtlrhCooNmWexuO_va0640-rVSj7aRg03YwV1D5DYPvnD9cSaQB0lceUui9rknYD3z2fRjl0XJdtHmgnQ-yyfGJzfmKrnxOZXPE7_tiP6BEqEvaf3dSYWYPT4Kovh6qS2nZ7o" alt="Portrait of Nadia K." class="w-11 h-11 rounded-full object-cover" data-stitch-original-src="55ca3f44c013a208===../../images/avatar_reader_1.jpg">
+            <div>
+              <p class="text-title-sm text-light-primary">Nadia K.</p>
+              <p class="text-body-sm text-light-on-surface-variant">Product Strategist, London</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-5">
+          <p class="text-body-md text-light-on-surface-variant text-pretty">
+            “Finally a digital bookstore with clean formatting and zero clutter. I bought The Psychology of Money and Shop Management for my team.”
+          </p>
+          <div class="flex items-center gap-3 pt-3 border-t border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZ5UPqaEH8SndvgUnkNwRf5mblrwC9iZbYqDEOrp831_1qoxi545etA8-IhRwXg1tPNurlW7LjeQBi0qR2g2Q69wa_blVgZNRdwwc_9qs3IXvIYtasfGqm81d1DKvHmkSehB3SvuMiOVhJX7rxMerRWtN-58WwQBXjWInboQgAYlpi5oNxfY_RTQRvxYJaSaoxNL8Af7IHFeJYncLqQ7_sdZmCL6sKiSyH5L2sCfEzuoxR9uElT-0Z3sI" alt="Portrait of David O." class="w-11 h-11 rounded-full object-cover" data-stitch-original-src="07588da316cc9d56===../../images/avatar_reader_2.jpg">
+            <div>
+              <p class="text-title-sm text-light-primary">David O.</p>
+              <p class="text-body-sm text-light-on-surface-variant">Operations Director, Toronto</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-5">
+          <p class="text-body-md text-light-on-surface-variant text-pretty">
+            “Having WhatsApp order updates alongside email delivery makes international purchasing completely stress-free.”
+          </p>
+          <div class="flex items-center gap-3 pt-3 border-t border-light-outline-variant">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBCIcfFrgkSXfCmE5I9Y_5Ne-5UWXIb5T8dljaBxZbf-UBQ1Q-594sxb_EepQv0cFuJCvJn8_ZfRrk9VpAD78aw-C3jrZMoRT4rpZyiM2x2_P6bhnsFI1CwYqWHAe2XtXd8x8hBE8e7oLV7-phvbUREh3QU7cfrlLfZkNRKYt7kNVii5TgM6Sd5IP5uryfrA9KIT7MD9SxZBunFmPVzImoBZ8br5MRVj0Qxva5e-v86bYKrkUONd4BLmg" alt="Portrait of Tariq M." class="w-11 h-11 rounded-full object-cover" data-stitch-original-src="93fe6855b625ce14===../../images/avatar_reader_3.jpg">
+            <div>
+              <p class="text-title-sm text-light-primary">Tariq M.</p>
+              <p class="text-body-sm text-light-on-surface-variant">Founder, Dubai</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="max-w-7xl mx-auto px-4 lg:px-6 pb-16">
+      <div class="bg-light-primary text-light-on-primary rounded-lg p-8 lg:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+        <div class="max-w-xl">
+          <span class="text-label-sm text-gold-accent uppercase">Weekly Reading Dispatch</span>
+          <h2 class="font-headline text-headline-md lg:text-headline-lg mt-1">Receive Curated Book Notes &amp; New Releases</h2>
+          <p class="text-body-md text-light-on-primary-container mt-2">
+            One thoughtful letter every Sunday with new arrivals and member-only edition discounts.
+          </p>
+        </div>
+        <form id="newsletter-form" class="w-full lg:w-auto flex flex-col sm:flex-row gap-3">
+          <input id="newsletter-email" type="email" required placeholder="Enter your email address" class="sm:w-72 px-4 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-2 focus:ring-gold-accent">
+          <button type="submit" class="px-6 py-3 rounded bg-gold-accent text-light-primary font-body text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change">
+            Subscribe
+          </button>
+        </form>
+      </div>
+      <p id="newsletter-feedback" class="hidden text-body-sm text-success mt-3 text-right"></p>
+    </section>
+  </main>
+
+  <!-- Professional Footer -->
+  <footer id="footer" class="bg-light-surface-container-low border-t border-light-outline-variant pt-14 pb-8">
+    <div class="max-w-7xl mx-auto px-4 lg:px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-light-outline-variant">
+      <div class="flex flex-col gap-3">
+        <span class="font-headline text-headline-sm text-light-primary">BookWave Store</span>
+        <p class="text-body-sm text-light-on-surface-variant">
+          An international digital bookstore dedicated to timeless ideas in finance, leadership, and management.
+        </p>
+      </div>
+      <div class="flex flex-col gap-2.5">
+        <h3 class="text-title-sm text-light-primary">Storefront</h3>
+        <a href="../all-books/AllBooks.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary">All Books</a>
+        <a href="#categories" class="text-body-sm text-light-on-surface-variant hover:text-light-primary">Book Categories</a>
+        <a href="../book-details/BookDetails.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary">Featured Edition</a>
+        <a href="../checkout/Checkout.html" class="text-body-sm text-light-on-surface-variant hover:text-light-primary">Shopping Cart &amp; Checkout</a>
+      </div>
+      <div class="flex flex-col gap-2.5">
+        <h3 class="text-title-sm text-light-primary">Support &amp; Legal</h3>
+        <a href="#about" class="text-body-sm text-light-on-surface-variant hover:text-light-primary">About BookWave</a>
+        <a href="#footer" class="text-body-sm text-light-on-surface-variant hover:text-light-primary">Contact &amp; FAQ</a>
+        <a href="#footer" class="text-body-sm text-light-on-surface-variant hover:text-light-primary">Privacy Policy</a>
+        <a href="#footer" class="text-body-sm text-light-on-surface-variant hover:text-light-primary">Terms of Service</a>
+      </div>
+      <div class="flex flex-col gap-2.5">
+        <h3 class="text-title-sm text-light-primary">Operations</h3>
+        <a href="../admin-dashboard/AdminDashboard.html" class="text-body-sm text-light-secondary hover:text-light-primary">Admin Dashboard (/admin)</a>
+        <p class="text-body-sm text-light-on-surface-variant">support@bookwavestore.com</p>
+        <p class="text-body-sm text-light-on-surface-variant">WhatsApp Desk: +1 (555) 234-8910</p>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 lg:px-6 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-body-sm text-light-on-surface-variant">
+      <p>© 2026 BookWave Store. All rights reserved.</p>
+      <p>Prepared for Supabase, secure digital delivery &amp; payment verification.</p>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Shopping Cart Drawer -->
+  <aside id="cart-drawer" class="hidden fixed inset-0 z-50 bg-light-scrim/40 flex justify-end">
+    <div class="w-full max-w-md bg-light-surface min-h-[1024px] flex flex-col justify-between border-l border-light-outline-variant p-6" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-6">
+        <div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+          <h2 class="font-headline text-headline-sm text-light-primary">Your Reading Bag</h2>
+          <button id="close-cart-btn" type="button" aria-label="Close cart" class="w-9 h-9 rounded-full flex items-center justify-center hover:bg-light-surface-container">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+        <div id="cart-items-list" class="flex flex-col gap-4"></div>
+      </div>
+
+      <div class="border-t border-light-outline-variant pt-5 flex flex-col gap-4">
+        <div class="flex items-center justify-between">
+          <span class="text-body-md text-light-on-surface-variant">Subtotal</span>
+          <span id="cart-subtotal" class="font-headline text-headline-sm text-light-primary tabular-nums">$0.00</span>
+        </div>
+        <a href="../checkout/Checkout.html" class="w-full py-3 rounded bg-light-primary text-light-on-primary text-center hover:bg-light-primary-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Proceed to Checkout</span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <script>
+    // Dynamic Catalogue Data Model (Structured for Supabase integration)
+    const BOOK_CATALOGUE = [
+      {
+        id: 'bw-001',
+        title: 'The Psychology of Money',
+        author: 'Morgan Housel',
+        category: 'Personal Finance',
+        description: 'Timeless lessons on wealth, greed, and happiness told through nineteen short stories.',
+        price: 14.99,
+        originalPrice: 19.99,
+        rating: 4.9,
+        reviews: 418,
+        badge: 'Bestseller'
+      },
+      {
+        id: 'bw-002',
+        title: 'Rich Dad Poor Dad',
+        author: 'Robert T. Kiyosaki',
+        category: 'Personal Finance',
+        description: 'What the rich teach their kids about money that the poor and middle class do not.',
+        price: 12.99,
+        originalPrice: 16.99,
+        rating: 4.8,
+        reviews: 512,
+        badge: 'Featured'
+      },
+      {
+        id: 'bw-003',
+        title: 'Shop Management',
+        author: 'Frederick Winslow Taylor',
+        category: 'Management & Ops',
+        description: 'Classic operational treatise on scientific workflow, standards, and organizational clarity.',
+        price: 9.99,
+        originalPrice: null,
+        rating: 4.7,
+        reviews: 124,
+        badge: 'New Arrival'
+      },
+      {
+        id: 'bw-004',
+        title: 'The 5 Levels of Leadership',
+        author: 'John C. Maxwell',
+        category: 'Leadership',
+        description: 'Proven steps to maximize your potential from positional authority to lasting influence.',
+        price: 16.50,
+        originalPrice: 21.00,
+        rating: 4.9,
+        reviews: 289,
+        badge: 'Bestseller'
+      }
+    ];
+
+    let cart = [
+      { ...BOOK_CATALOGUE[0], qty: 1 },
+      { ...BOOK_CATALOGUE[3], qty: 1 }
+    ];
+
+    try {
+      const saved = localStorage.getItem('bookwave_cart');
+      if (saved) cart = JSON.parse(saved);
+    } catch (e) {}
+
+    function saveCart() {
+      try { localStorage.setItem('bookwave_cart', JSON.stringify(cart)); } catch (e) {}
+    }
+
+    function renderBooks() {
+      const grid = document.getElementById('featured-books-grid');
+      grid.innerHTML = BOOK_CATALOGUE.map(book => `
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action"
+          class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-4 hover:border-gold-accent transition-all duration-book-hover ease-book-hover hover:-translate-y-1">
+          <div class="flex flex-col gap-3">
+            <div class="relative aspect-[3/4] rounded border border-dashed border-light-outline bg-light-surface-container-low flex flex-col items-center justify-center p-4 text-center">
+              <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container text-label-sm">${book.badge}</span>
+              <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant mb-2" aria-hidden="true">menu_book</span>
+              <p class="font-headline text-title-md text-light-primary">${book.title}</p>
+              <p class="text-body-sm text-light-on-surface-variant mt-1">${book.author}</p>
+              <span class="mt-3 px-2 py-0.5 rounded bg-light-surface-container text-label-sm text-light-on-surface-variant">Cover Pending Upload</span>
+            </div>
+
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-label-sm text-light-secondary uppercase">${book.category}</span>
+              <span class="inline-flex items-center gap-1 text-body-sm text-light-on-surface-variant tabular-nums">
+                <span class="material-symbols-outlined text-body-md text-gold-accent" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                ${book.rating} (${book.reviews})
+              </span>
+            </div>
+
+            <div>
+              <h3 class="font-headline text-headline-sm text-light-primary">${book.title}</h3>
+              <p class="text-body-sm text-light-on-surface-variant">${book.author}</p>
+            </div>
+            <p class="text-body-sm text-light-on-surface-variant text-pretty">${book.description}</p>
+          </div>
+
+          <footer class="pt-3 border-t border-light-outline-variant flex flex-col gap-3">
+            <div class="flex items-baseline gap-2">
+              <span class="text-title-lg text-light-primary tabular-nums">$${book.price.toFixed(2)}</span>
+              ${book.originalPrice ? `<span class="text-body-sm text-light-on-surface-variant line-through tabular-nums">$${book.originalPrice.toFixed(2)}</span>` : ''}
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="addToCart('${book.id}')" type="button" class="px-3 py-2 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container text-label-md transition-colors duration-state-change">
+                Add to Cart
+              </button>
+              <a href="../book-details/BookDetails.html" class="px-3 py-2 rounded border border-light-outline-variant text-center text-light-primary hover:border-gold-accent text-label-md transition-colors duration-state-change">
+                View Details
+              </a>
+            </div>
+          </footer>
+        </article>
+      `).join('');
+    }
+
+    function renderCart() {
+      const count = cart.reduce((sum, item) => sum + item.qty, 0);
+      document.querySelector('#cart-count-badge span').textContent = count;
+      const list = document.getElementById('cart-items-list');
+      if (cart.length === 0) {
+        list.innerHTML = '<p class="text-body-md text-light-on-surface-variant">Your reading bag is empty.</p>';
+      } else {
+        list.innerHTML = cart.map(item => `
+          <div class="flex items-center justify-between gap-3 p-3 rounded border border-light-outline-variant bg-light-surface-container-low">
+            <div class="flex-1 min-w-0">
+              <p class="text-title-sm text-light-primary">${item.title}</p>
+              <p class="text-body-sm text-light-on-surface-variant">${item.author} · $${item.price.toFixed(2)}</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="updateQty('${item.id}', -1)" type="button" class="w-7 h-7 rounded border border-light-outline-variant bg-light-surface-container-lowest">-</button>
+              <span class="text-label-md tabular-nums w-5 text-center">${item.qty}</span>
+              <button onclick="updateQty('${item.id}', 1)" type="button" class="w-7 h-7 rounded border border-light-outline-variant bg-light-surface-container-lowest">+</button>
+            </div>
+          </div>
+        `).join('');
+      }
+      const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+      document.getElementById('cart-subtotal').textContent = `$${subtotal.toFixed(2)}`;
+    }
+
+    window.addToCart = function(id) {
+      const book = BOOK_CATALOGUE.find(b => b.id === id);
+      const existing = cart.find(i => i.id === id);
+      if (existing) existing.qty += 1;
+      else cart.push({ ...book, qty: 1 });
+      saveCart();
+      renderCart();
+      document.getElementById('cart-drawer').classList.remove('hidden');
+    };
+
+    window.updateQty = function(id, delta) {
+      const idx = cart.findIndex(i => i.id === id);
+      if (idx === -1) return;
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      saveCart();
+      renderCart();
+    };
+
+    document.getElementById('open-cart-btn').addEventListener('click', () => document.getElementById('cart-drawer').classList.remove('hidden'));
+    document.getElementById('close-cart-btn').addEventListener('click', () => document.getElementById('cart-drawer').classList.add('hidden'));
+    document.getElementById('open-search-btn').addEventListener('click', () => document.getElementById('search-drawer').classList.toggle('hidden'));
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => document.getElementById('mobile-nav-drawer').classList.remove('hidden'));
+    document.getElementById('close-mobile-menu').addEventListener('click', () => document.getElementById('mobile-nav-drawer').classList.add('hidden'));
+
+    document.getElementById('newsletter-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('newsletter-email').value.trim();
+      const fb = document.getElementById('newsletter-feedback');
+      fb.textContent = `Thank you — ${email} is subscribed to the weekly BookWave dispatch (ready for Supabase sync).`;
+      fb.classList.remove('hidden');
+      e.target.reset();
+    });
+
+    renderBooks();
+    renderCart();
+  </script>
+
+
+</body></html>
