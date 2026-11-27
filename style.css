@@ -1,0 +1,299 @@
+---
+name: "BookWave Store"
+description: "Warm editorial digital bookstore design system pairing espresso brown, cream paper surfaces, and antique gold accents with Playfair serif headings and Poppins body typography."
+---
+
+## Overview
+
+BookWave Store is an international digital bookstore crafted for discerning readers who value timeless ideas, quiet focus, and tactile editorial craft. The visual language draws from classic independent bookshops and fine print publishing: warm espresso ink, archival cream paper surfaces, crisp white reading cards, and restrained antique gold accents.
+
+The design style blends **Editorial Minimalism** with **Subtle Tactile Depth**—generous whitespace, disciplined typographic hierarchy, and gentle 3D book-cover perspective without visual clutter, heavy gradients, or generic SaaS templates. Both the customer storefront and the `/admin` operations suite share this unified, calm authority.
+
+## Colors
+
+The palette is anchored in deep espresso brown (`primary`) for primary actions and editorial authority, paired with antique gold (`secondary` and `gold-accent`) for ratings, badges, and subtle highlights. Light mode uses warm archival cream (`surface`) and pure white (`surface-container-lowest`) for elevated book cards; dark mode uses deep roasted umber (`#161311`) rather than pure black to prevent halation.
+
+- **Primary (Espresso):** Conveys literary authority and warmth. Used for primary CTAs, active navigation indicators, and key headers.
+- **Secondary & Gold Accent:** Used sparingly for star ratings, bestseller ribbons, and subtle focus highlights.
+- **Surfaces:** Warm cream paper tiers step cleanly from `surface` (`#FFF8F5`) to `surface-container-lowest` (`#FFFFFF`) for cards and modals.
+- **Semantic Status:** `success`, `warning`, and `error` are reserved strictly for payment verification, order status, and form validation.
+
+```yaml
+colors:
+  gold-accent: "#C59B43"
+  success: "#1E6B43"
+  on-success: "#FFFFFF"
+  success-container: "#D3F4E0"
+  on-success-container: "#0B3B21"
+  warning: "#8C5A00"
+  on-warning: "#FFFFFF"
+  warning-container: "#FFE8C2"
+  on-warning-container: "#3E2600"
+  light:
+    primary: "#230F03"
+    on-primary: "#FFFFFF"
+    primary-container: "#3B2314"
+    on-primary-container: "#AC8874"
+    secondary: "#7A5900"
+    on-secondary: "#FFFFFF"
+    secondary-container: "#FDCE70"
+    on-secondary-container: "#775600"
+    tertiary: "#00181A"
+    on-tertiary: "#FFFFFF"
+    tertiary-container: "#112D30"
+    on-tertiary-container: "#799598"
+    error: "#BA1A1A"
+    on-error: "#FFFFFF"
+    error-container: "#FFDAD6"
+    on-error-container: "#93000A"
+    background: "#FFF8F5"
+    on-background: "#1E1B19"
+    surface: "#FFF8F5"
+    surface-dim: "#E0D8D5"
+    surface-bright: "#FFF8F5"
+    surface-container-lowest: "#FFFFFF"
+    surface-container-low: "#FAF2EF"
+    surface-container: "#F4ECE9"
+    surface-container-high: "#EFE6E3"
+    surface-container-highest: "#E9E1DE"
+    on-surface: "#1E1B19"
+    surface-variant: "#F0DFD7"
+    on-surface-variant: "#50443F"
+    outline: "#82746E"
+    outline-variant: "#D4C3BB"
+    inverse-surface: "#33302E"
+    inverse-on-surface: "#F7EFEC"
+    inverse-primary: "#E7BEA8"
+    shadow: "#000000"
+    scrim: "#000000"
+  dark:
+    primary: "#E7BEA8"
+    on-primary: "#442A1B"
+    primary-container: "#3B2314"
+    on-primary-container: "#AC8874"
+    secondary: "#EEC064"
+    on-secondary: "#402D00"
+    secondary-container: "#7D5B00"
+    on-secondary-container: "#FFD78B"
+    tertiary: "#AFCCCF"
+    on-tertiary: "#193438"
+    tertiary-container: "#112D30"
+    on-tertiary-container: "#799598"
+    error: "#FFB4AB"
+    on-error: "#690005"
+    error-container: "#93000A"
+    on-error-container: "#FFDAD6"
+    background: "#161311"
+    on-background: "#E9E1DE"
+    surface: "#161311"
+    surface-dim: "#161311"
+    surface-bright: "#3C3836"
+    surface-container-lowest: "#100E0C"
+    surface-container-low: "#1E1B19"
+    surface-container: "#221F1D"
+    surface-container-high: "#2D2927"
+    surface-container-highest: "#383432"
+    on-surface: "#E9E1DE"
+    surface-variant: "#50443F"
+    on-surface-variant: "#D4C3BB"
+    outline: "#9C8E87"
+    outline-variant: "#50443F"
+    inverse-surface: "#E9E1DE"
+    inverse-on-surface: "#33302E"
+    inverse-primary: "#775845"
+    shadow: "#000000"
+    scrim: "#000000"
+```
+
+## Typography
+
+BookWave Store pairs **Playfair** for editorial display and section headings with **Poppins** for clean, legible UI copy, product metadata, and admin tables, and **Source Code Pro** for order IDs, ISBNs, and transaction references.
+
+```yaml
+typography:
+  display-lg:
+    fontFamily: "Playfair"
+    fontSize: 52px
+    fontWeight: 700
+    lineHeight: 60px
+    letterSpacing: -0.75px
+  display-lg-mobile:
+    fontFamily: "Playfair"
+    fontSize: 32px
+    fontWeight: 700
+    lineHeight: 38px
+    letterSpacing: -0.25px
+  display-md:
+    fontFamily: "Playfair"
+    fontSize: 40px
+    fontWeight: 600
+    lineHeight: 48px
+    letterSpacing: -0.5px
+  display-md-mobile:
+    fontFamily: "Playfair"
+    fontSize: 28px
+    fontWeight: 600
+    lineHeight: 34px
+    letterSpacing: -0.25px
+  headline-lg:
+    fontFamily: "Playfair"
+    fontSize: 34px
+    fontWeight: 600
+    lineHeight: 42px
+    letterSpacing: -0.25px
+  headline-lg-mobile:
+    fontFamily: "Playfair"
+    fontSize: 24px
+    fontWeight: 600
+    lineHeight: 30px
+    letterSpacing: 0px
+  headline-md:
+    fontFamily: "Playfair"
+    fontSize: 24px
+    fontWeight: 600
+    lineHeight: 32px
+    letterSpacing: 0px
+  headline-sm:
+    fontFamily: "Playfair"
+    fontSize: 20px
+    fontWeight: 600
+    lineHeight: 28px
+    letterSpacing: 0px
+  title-lg:
+    fontFamily: "Poppins"
+    fontSize: 18px
+    fontWeight: 600
+    lineHeight: 26px
+    letterSpacing: 0px
+  title-md:
+    fontFamily: "Poppins"
+    fontSize: 16px
+    fontWeight: 600
+    lineHeight: 24px
+    letterSpacing: 0.1px
+  title-sm:
+    fontFamily: "Poppins"
+    fontSize: 14px
+    fontWeight: 600
+    lineHeight: 20px
+    letterSpacing: 0.1px
+  body-lg:
+    fontFamily: "Poppins"
+    fontSize: 16px
+    fontWeight: 400
+    lineHeight: 26px
+    letterSpacing: 0px
+  body-md:
+    fontFamily: "Poppins"
+    fontSize: 14px
+    fontWeight: 400
+    lineHeight: 22px
+    letterSpacing: 0px
+  body-sm:
+    fontFamily: "Poppins"
+    fontSize: 12px
+    fontWeight: 400
+    lineHeight: 18px
+    letterSpacing: 0.1px
+  label-lg:
+    fontFamily: "Poppins"
+    fontSize: 14px
+    fontWeight: 500
+    lineHeight: 20px
+    letterSpacing: 0.1px
+  label-md:
+    fontFamily: "Poppins"
+    fontSize: 12px
+    fontWeight: 500
+    lineHeight: 16px
+    letterSpacing: 0.25px
+  label-sm:
+    fontFamily: "Poppins"
+    fontSize: 12px
+    fontWeight: 600
+    lineHeight: 16px
+    letterSpacing: 0.5px
+  mono-sm:
+    fontFamily: "Source Code Pro"
+    fontSize: 12px
+    fontWeight: 500
+    lineHeight: 18px
+    letterSpacing: 0px
+```
+
+## Layout & Spacing
+
+The storefront uses a **Fixed-Max-Width 12-Column Grid** (`max-w-7xl` / `1280px`) on desktop with `24px` gutters and `48px`–`64px` vertical section rhythm, collapsing to a 1- or 2-column fluid grid with `16px` page margins on mobile (`< 768px`). The `/admin` dashboard uses a persistent `256px` left sidebar on desktop (`>= 1024px`) paired with a fluid main content area and `16px`–`24px` card gutters.
+
+```yaml
+spacing:
+  gutter-xs: 4px
+  gutter-sm: 8px
+  gutter-md: 16px
+  gutter-lg: 24px
+  gutter-xl: 32px
+  section: 64px
+  page-margin: 24px
+```
+
+## Elevation & Depth
+
+Depth is conveyed primarily through **tonal surface stepping** (`surface` -> `surface-container-low` -> `surface-container-lowest`) and crisp `1px` `outline-variant` hairlines, avoiding heavy drop shadows on standard UI cards. Book covers and the hero 3D showcase use soft, warm-tinted ambient shadows (`rgba(35, 15, 3, 0.14)`) to evoke physical books resting on paper.
+
+## Shapes
+
+Corners are refined and bookish—crisp enough to feel editorial, soft enough to feel welcoming. Buttons and inputs use `8px` (`DEFAULT`), book cards and admin panels use `12px` (`md`), and pills or status badges use `full`.
+
+```yaml
+rounded:
+  sm: 4px
+  DEFAULT: 8px
+  md: 12px
+  lg: 16px
+  xl: 24px
+  full: 9999px
+```
+
+## Motion & Micro-interaction
+
+Motion is calm, tactile, and GPU-composited (`transform` and `opacity` only). Book covers lift gently (`translateY(-4px)`) with a subtle 3D tilt on hover; drawers and modals decelerate smoothly into place. All animations respect `prefers-reduced-motion` and avoid layout-thrashing transitions.
+
+```yaml
+motion:
+  state-change:
+    duration: 150ms
+    delay: 0ms
+    timingFunction: ease-out
+  book-hover:
+    duration: 280ms
+    delay: 0ms
+    timingFunction: cubic-bezier(0.2, 0, 0, 1)
+  surface-enter:
+    duration: 260ms
+    delay: 0ms
+    timingFunction: cubic-bezier(0.2, 0, 0, 1)
+  surface-exit:
+    duration: 180ms
+    delay: 0ms
+    timingFunction: cubic-bezier(0.3, 0, 1, 1)
+```
+
+## Voice & Content Strategy
+
+- **Tone of voice:** Warm, cultured, and direct—like a knowledgeable independent bookseller. Avoids hype, exclamation-mark clutter, or generic e-commerce urgency ("HURRY!", "BUY NOW OR MISS OUT").
+- **Capitalisation:** Title case for book titles, navigation items, and primary hero headings; sentence case for descriptions, form labels, and admin table cells.
+- **Button and action labels:** Clear verb-first phrases (`Explore Books`, `Add to Cart`, `Buy Now`, `Place Order`, `Publish Book`).
+- **Numbers & currency:** USD (`$14.99`) with `tabular-nums` on all prices, ratings, and admin KPIs.
+- **Digital delivery clarity:** Explicitly reassure customers that ebooks are delivered digitally only after payment verification, and never expose download links prior to verification.
+
+## Components
+
+Component implementations live as individual HTML sticker sheet files in
+`components/`. Each file contains the canonical, styled HTML components with
+`<!-- COMPONENT: name -->` comment markers. Read each file before use.
+
+- **Badge** → `@components/badge.html` — `badge-numeric`, `badge-dot`
+- **Button** → `@components/button.html` — `button-primary`, `button-icon`, `button-with-icon`
+- **Card** → `@components/card.html` — `card-elevated`, `card-action`, `card-interactive`, `card-interactive-2`
+- **Input Field** → `@components/input-field.html` — `input-field-text`, `input-field-icon`
+- **Table** → `@components/table.html` — `table-standard`, `table-interactive`, `table-selectable`
